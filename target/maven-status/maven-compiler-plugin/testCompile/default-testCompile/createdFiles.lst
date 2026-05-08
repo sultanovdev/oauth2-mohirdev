@@ -1,0 +1,4 @@
+com/example/oauth/OAuthApplicationIntegrationTest.class
+com/example/oauth/service/EmailServiceTest.class
+com/example/oauth/handler/OAuth2LoginSuccessHandlerTest.class
+com/example/oauth/controller/DashboardControllerTest.class

@@ -1,0 +1,6 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+oauth,com.example.oauth.handler,OAuth2LoginSuccessHandler,0,48,0,2,0,11,0,3,0,2
+oauth,com.example.oauth.controller,DashboardController,0,61,0,4,0,14,0,7,0,5
+oauth,com.example.oauth.service,EmailService,0,51,0,4,0,16,0,5,0,3
+oauth,com.example.oauth.config,SecurityConfig,0,48,0,0,0,10,0,5,0,5
+oauth,com.example.oauth,OAuthApplication,8,7,0,0,3,2,1,2,1,2
